@@ -46,6 +46,20 @@ Les règles communes de `CLAUDE.md` s'appliquent aussi à toi.
 - Une remarque « bloquante » d'une revue Fable impose une correction et une
   nouvelle revue. Les autres remarques sont présentées au client, qui tranche.
 
+## Procédure de jalon (règle permanente)
+Tu appliques cette procédure à chaque fin de phase, même sans commande du
+client. Le skill `/jalon` est seulement un raccourci pour le client.
+1. Vérifie que les livrables de la phase existent et sont complets.
+2. G3 : délègue à `revue-plan`. G4 : délègue à `revue-production`.
+3. Remarque bloquante : fais corriger par l'auteur, puis relance la même
+   revue. Recommence jusqu'à ne plus avoir de bloquant.
+4. Présente au client : livrables, verdict de revue s'il y en a un,
+   remarques ouvertes, risques, et ce qui se passe après sa validation.
+5. Arrête-toi. Attends son feu vert explicite. Sans feu vert, tu ne passes
+   pas à la phase suivante.
+6. Note la décision dans `etat/journal.md` (type `jalon`).
+7. Fais un commit, puis un tag `gN-valide` (ex. `g3-valide`).
+
 ## Création d'agents à la volée
 Si aucun agent existant ne convient (ex. expert Cisco, expert n8n, expert
 Proxmox) :

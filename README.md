@@ -10,6 +10,8 @@
 - `/demarrage` : lance l'analyse du besoin.
 - `/statut` : état du projet en dix lignes.
 - `/jalon G1…G5` : prépare une validation (revue Fable pour G3 et G4).
+  Le chef de projet applique aussi cette procédure seul, à chaque fin de
+  phase : la commande est un raccourci.
 - `/cloture` : bilan et améliorations du template.
 
 ## Principes
