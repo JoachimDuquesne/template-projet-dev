@@ -30,7 +30,7 @@ Ce fichier contient seulement les règles valables pour tous.
 | `src/` | code, scripts, workflows |
 | `infra/` | configs systèmes et réseau, IaC, procédures |
 | `tests/` | tests et rapports d'exécution |
-| `etat/` | journal, backlog, registre des agents (chef de projet seulement) |
+| `etat/` | journal, backlog, registre des agents (tenus par le chef de projet ; le planificateur remplit le backlog) |
 
 ## Actions qui demandent toujours le feu vert du client
 Mise en production, modification d'un équipement réseau ou d'un serveur réel,

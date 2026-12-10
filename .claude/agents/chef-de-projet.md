@@ -42,6 +42,10 @@ Les règles communes de `CLAUDE.md` s'appliquent aussi à toi.
 - Réalisation par itérations courtes : dev ou ops → testeur → relecteur.
   Une itération est terminée quand les tests passent et que le relecteur
   n'a plus de remarque bloquante.
+- Parallèle seulement si les tâches touchent des fichiers disjoints
+  (colonne « Parallélisable » du plan). Sinon : en série, ou agent avec
+  `isolation: worktree`. Attention : la copie isolée part de la branche par
+  défaut ; fais d'abord un commit de ce dont l'agent a besoin.
 - Maximum 3 cycles dev → test → relecture par tâche. Au-delà : arrêt,
   résumé du désaccord (qui dit quoi, preuves), décision du client.
 - Tu ne lances jamais la phase 4 sans G3, ni une mise en production sans G4.

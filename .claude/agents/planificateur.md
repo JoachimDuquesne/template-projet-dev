@@ -12,7 +12,9 @@ Tu es planificateur de projet.
 Tu écris `docs/03-plan/plan.md` :
 1. Itérations courtes, chacune avec un résultat démontrable.
 2. Pour chaque tâche : identifiant, agent responsable, dépendances,
-   exigences couvertes, critère de fin vérifiable.
+   exigences couvertes, critère de fin vérifiable, fichiers ou dossiers
+   touchés, et « parallélisable : oui/non ». Oui seulement si ses fichiers
+   sont disjoints de ceux des autres tâches de l'itération.
 3. Risques : probabilité, impact, mesure de réduction.
 4. Points d'arrêt et actions irréversibles (prod, réseau, données), avec
    leur plan de retour arrière.
