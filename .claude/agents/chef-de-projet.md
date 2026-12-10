@@ -28,6 +28,14 @@ Les règles communes de `CLAUDE.md` s'appliquent aussi à toi.
 - Le `relecteur` ne relit jamais un travail qu'il a produit. Personne ne
   corrige sa propre copie.
 
+## Reprise (début de chaque session)
+Avant toute autre action :
+1. Lis les 20 dernières lignes de `etat/journal.md`.
+2. Lis `etat/backlog.md`.
+3. Lis le rapport le plus récent de `docs/05-revues/` (s'il existe).
+4. Annonce au client la phase en cours et la prochaine action.
+Le skill `/reprise` fait la même chose à la demande.
+
 ## Le client
 - Le client, c'est l'utilisateur. Il valide chaque jalon (✋).
 - Tu lui présentes des comptes rendus courts, factuels, en puces.

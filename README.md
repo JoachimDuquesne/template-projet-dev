@@ -9,6 +9,8 @@
 ## Commandes
 - `/demarrage` : lance l'analyse du besoin.
 - `/statut` : état du projet en dix lignes.
+- `/reprise` : reprend le projet en début de session (journal, backlog,
+  dernière revue, prochaine action). Le chef de projet le fait aussi seul.
 - `/jalon G1…G5` : prépare une validation (revue Fable pour G3 et G4).
   Le chef de projet applique aussi cette procédure seul, à chaque fin de
   phase : la commande est un raccourci.
