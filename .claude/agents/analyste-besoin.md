@@ -3,6 +3,7 @@ name: analyste-besoin
 description: Analyse la demande du client dans docs/00-brief. À utiliser en premier, pour transformer une demande brute en exigences claires, hypothèses et questions ouvertes.
 tools: Read, Write, Edit, Glob, Grep
 model: sonnet
+maxTurns: 25
 color: blue
 ---
 

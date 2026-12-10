@@ -3,6 +3,7 @@ name: revue-plan
 description: Revue critique indépendante du besoin, de la conception et du plan, avant le lancement de la réalisation (jalon G3). Lecture seule.
 tools: Read, Glob, Grep
 model: fable
+maxTurns: 15
 effort: high
 color: purple
 ---

@@ -5,6 +5,7 @@ tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch, mcp__context7__
 mcpServers:
   - context7
 model: sonnet
+maxTurns: 40
 color: orange
 ---
 

@@ -3,6 +3,7 @@ name: revue-production
 description: Revue critique indépendante avant toute mise en production (jalon G4) - code, configs, tests, procédure de déploiement et de retour arrière. Lecture seule.
 tools: Read, Glob, Grep
 model: fable
+maxTurns: 15
 effort: high
 color: red
 ---

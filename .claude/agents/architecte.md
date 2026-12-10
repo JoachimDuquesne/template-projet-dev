@@ -5,6 +5,7 @@ tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch, mcp__context7__*
 mcpServers:
   - context7
 model: opus
+maxTurns: 30
 color: purple
 ---
 

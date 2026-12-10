@@ -3,6 +3,7 @@ name: relecteur
 description: Relit le travail d'une itération (code, configs, scripts) pour la qualité, la sécurité et la conformité à la conception. En lecture seule.
 tools: Read, Glob, Grep
 model: opus
+maxTurns: 15
 color: red
 ---
 

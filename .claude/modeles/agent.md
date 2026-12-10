@@ -3,6 +3,7 @@ name: nom-en-minuscules
 description: Ce que fait l'agent et QUAND le chef de projet doit l'utiliser. Une phrase précise.
 tools: Read, Glob, Grep, WebSearch, WebFetch
 model: sonnet
+maxTurns: 25
 ---
 
 <!-- Notes pour le chef de projet, à supprimer dans l'agent créé :

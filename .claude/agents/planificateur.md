@@ -3,6 +3,7 @@ name: planificateur
 description: Construit le plan de réalisation à partir de la conception validée (G2) - itérations, tâches, dépendances, risques, critères de fin.
 tools: Read, Write, Edit, Glob, Grep
 model: sonnet
+maxTurns: 25
 color: cyan
 ---
 

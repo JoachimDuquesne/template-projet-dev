@@ -3,6 +3,7 @@ name: documentaliste
 description: Rédige la documentation de livraison - guide utilisateur, runbook d'exploitation, procédure de retour arrière - à partir de ce qui est réellement livré.
 tools: Read, Write, Edit, Glob, Grep
 model: sonnet
+maxTurns: 25
 color: pink
 ---
 

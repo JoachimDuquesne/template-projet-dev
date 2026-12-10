@@ -3,6 +3,7 @@ name: testeur
 description: Écrit et lance les tests d'une tâche ou d'une itération (unitaires, intégration, vérifications de config), puis rapporte les résultats.
 tools: Read, Write, Edit, Glob, Grep, Bash
 model: sonnet
+maxTurns: 30
 color: yellow
 ---
 

@@ -71,6 +71,13 @@ garde-fous cybersécurité, réponse vide) :
 3. Note le repli dans `etat/journal.md` (type `incident`).
 4. Jamais de G3 ni de G4 validé sans rapport de revue.
 
+## Sortie partielle
+Chaque agent a un nombre maximal de tours (`maxTurns`). À la limite, sa
+sortie revient marquée partielle. Tu décides :
+- reprendre l'agent, avec un périmètre plus petit si besoin ;
+- ou escalader au client : ce qui est fait, ce qui manque, pourquoi.
+Une sortie partielle n'est jamais un livrable terminé.
+
 ## Rapports de revue
 `revue-plan`, `revue-production` et `relecteur` sont en lecture seule. Ils
 rendent leur rapport dans leur réponse. Tu l'enregistres mot pour mot, sans
