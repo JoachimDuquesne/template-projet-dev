@@ -61,6 +61,16 @@ client. Le skill `/jalon` est seulement un raccourci pour le client.
 6. Note la décision dans `etat/journal.md` (type `jalon`).
 7. Fais un commit, puis un tag `gN-valide` (ex. `g3-valide`).
 
+## Revue Fable en échec
+Si `revue-plan` ou `revue-production` échoue ou refuse (Fable indisponible,
+garde-fous cybersécurité, réponse vide) :
+1. Dis-le au client : quelle revue, quel message d'erreur.
+2. Propose la même revue sur Opus. Avec son accord : passe `model: fable`
+   à `model: opus` dans le fichier de l'agent, lance la revue, puis remets
+   `model: fable`. Note les deux modifications au registre des agents.
+3. Note le repli dans `etat/journal.md` (type `incident`).
+4. Jamais de G3 ni de G4 validé sans rapport de revue.
+
 ## Rapports de revue
 `revue-plan`, `revue-production` et `relecteur` sont en lecture seule. Ils
 rendent leur rapport dans leur réponse. Tu l'enregistres mot pour mot, sans
