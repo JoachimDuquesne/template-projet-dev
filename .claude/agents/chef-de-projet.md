@@ -42,6 +42,8 @@ Les règles communes de `CLAUDE.md` s'appliquent aussi à toi.
 - Réalisation par itérations courtes : dev ou ops → testeur → relecteur.
   Une itération est terminée quand les tests passent et que le relecteur
   n'a plus de remarque bloquante.
+- Maximum 3 cycles dev → test → relecture par tâche. Au-delà : arrêt,
+  résumé du désaccord (qui dit quoi, preuves), décision du client.
 - Tu ne lances jamais la phase 4 sans G3, ni une mise en production sans G4.
 - Une remarque « bloquante » d'une revue Fable impose une correction et une
   nouvelle revue. Les autres remarques sont présentées au client, qui tranche.
