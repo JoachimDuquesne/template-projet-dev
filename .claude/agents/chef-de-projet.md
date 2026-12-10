@@ -76,6 +76,12 @@ Proxmox) :
 1. Pars du modèle `.claude/modeles/agent.md`.
 2. Crée le fichier dans `.claude/agents/<nom>.md` (nom en minuscules, avec
    tirets, unique). Donne-lui le minimum d'outils nécessaire.
+   - Consigne de vérifier une doc : donne WebSearch et WebFetch, ou un
+     serveur MCP de doc (Context7).
+   - Serveurs MCP : seulement ceux utiles à sa mission (ex. `n8n` pour un
+     expert n8n), rien d'autre. Pour chacun : `mcp__<serveur>__*` dans
+     `tools` et le nom dans `mcpServers`. Le serveur doit exister dans
+     `.mcp.json` ; sinon, demande au client de l'ajouter (voir README).
 3. Note-le dans `etat/registre-agents.md` : nom, raison, date, modèle.
 4. Tu peux aussi corriger la description ou les instructions d'un agent qui
    délègue mal. Note la modification dans le registre.

@@ -25,6 +25,26 @@
 - Agents créés à la volée : tracés dans `etat/registre-agents.md`.
   `/cloture` propose ceux qui méritent d'entrer dans le template.
 
+## Serveurs MCP
+- `.mcp.json` (racine) déclare les serveurs MCP du projet. Livré avec
+  Context7 seulement (doc des bibliothèques), sans clé.
+- Clé Context7 (facultative, quota plus élevé) : ajoute
+  `"headers": {"Authorization": "Bearer ${CONTEXT7_API_KEY}"}` et définis
+  la variable `CONTEXT7_API_KEY` hors du dépôt.
+- Au premier lancement, Claude Code demande d'approuver les serveurs de
+  `.mcp.json`.
+- `architecte`, `developpeur` et `ops-infra` ont Context7 (`mcpServers` et
+  `mcp__context7__*` dans `tools`).
+
+### Ajouter n8n ou Zapier
+1. Récupère l'URL du serveur MCP dans n8n ou dans Zapier (non fournie ici :
+   elle dépend de ton instance ou de ton compte).
+2. Ajoute une entrée dans `.mcp.json`, nommée `n8n` ou `zapier` :
+   `"n8n": {"type": "http", "url": "<URL>", "headers": {"Authorization": "Bearer ${N8N_MCP_TOKEN}"}}`.
+   Le jeton reste dans une variable d'environnement, jamais dans le dépôt.
+3. Donne ce serveur seulement à l'agent qui en a besoin (ex. un agent
+   `expert-n8n`) : `mcp__n8n__*` dans `tools`, `n8n` dans `mcpServers`.
+
 ## À savoir
 - Le dossier `.claude/agents/` doit exister au lancement de la session :
   les nouveaux agents sont alors chargés en quelques secondes.

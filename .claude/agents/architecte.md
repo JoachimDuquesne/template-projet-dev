@@ -1,7 +1,9 @@
 ---
 name: architecte
 description: Conçoit la solution technique à partir du besoin validé (G1) - architecture, choix d'outils, schémas, décisions (ADR). Pour logiciel, automatisation, systèmes et réseau.
-tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
+tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch, mcp__context7__*
+mcpServers:
+  - context7
 model: opus
 color: purple
 ---

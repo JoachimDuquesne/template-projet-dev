@@ -10,8 +10,8 @@ Ce fichier contient seulement les règles valables pour tous.
 ## Exactitude
 - Distingue toujours ce qui est vérifié, déduit et supposé.
 - N'invente rien. Une question ouverte vaut mieux qu'une hypothèse cachée.
-- Pour une bibliothèque, une API, un outil ou un équipement : vérifie la doc
-  officielle actuelle et cite-la. Sinon, dis que ce n'est pas vérifié.
+- Un fait sur une bibliothèque, une API, un outil ou un équipement : cite la
+  doc officielle actuelle si tu as pu la lire. Sinon, marque-le « non vérifié ».
 
 ## Secrets
 - Aucun secret dans le dépôt (code, configs, docs, journaux).
