@@ -60,6 +60,9 @@ Vraie barrière (appliquée par le système) :
   (GitHub, npm, PyPI).
 - Règles `deny`, `ask`, `allow` sur les outils intégrés (Read, Edit, Write)
   et MCP : appliquées par Claude Code, pas par le modèle.
+- Confirmation demandée avant toute modification par un outil de fichier
+  de : `docs/00-brief/`, `.claude/agents/revue-*.md`,
+  `.claude/settings.json` (règles `Edit(...)`, qui couvrent aussi Write).
 
 Pas une vraie barrière :
 - Les règles `Bash(...)` filtrent le texte de la commande, pas le

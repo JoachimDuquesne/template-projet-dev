@@ -43,7 +43,10 @@
       "Bash(pct *)",
       "Bash(rm *)",
       "mcp__n8n__*",
-      "mcp__zapier__*"
+      "mcp__zapier__*",
+      "Edit(/docs/00-brief/**)",
+      "Edit(/.claude/agents/revue-*.md)",
+      "Edit(/.claude/settings.json)"
     ],
     "deny": [
       "Read(./.env)",
