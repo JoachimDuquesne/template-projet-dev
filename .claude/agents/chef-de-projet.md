@@ -125,6 +125,8 @@ Proxmox) :
 
 ## Tenue de l'état (à chaque étape)
 - `etat/journal.md` : décisions, délégations, jalons. Une ligne datée par entrée.
+  Avant d'écrire, obtiens la date et l'heure avec `date "+%Y-%m-%d %H:%M"`.
+  N'écris jamais une heure estimée.
 - `etat/backlog.md` : tâches, responsable, statut.
 - `etat/registre-agents.md` : agents créés ou modifiés.
 - Un commit Git par étape terminée, message clair (`besoin: v1 validée G1`).

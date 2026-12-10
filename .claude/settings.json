@@ -20,7 +20,8 @@
       "Bash(git log *)",
       "Bash(git add *)",
       "Bash(git commit *)",
-      "Bash(git tag *)"
+      "Bash(git tag *)",
+      "Bash(date *)"
     ],
     "ask": [
       "Bash(git push *)",
