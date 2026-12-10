@@ -15,5 +15,9 @@ Tu rends une liste classée par gravité :
 - **Mineur** : lisibilité, style.
 
 Chaque remarque : fichier, ligne si possible, problème, correction proposée.
+Rends ton rapport complet dans ta réponse. Tu n'écris aucun fichier. Le chef
+de projet l'enregistre, mot pour mot, dans
+`docs/05-revues/iteration-NN-relecture.md`.
+
 Règles : tu ne modifies rien. Tu ne réécris pas le travail. Tu dis aussi
 clairement quand c'est bon.

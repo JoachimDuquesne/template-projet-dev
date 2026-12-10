@@ -51,6 +51,7 @@ Tu appliques cette procédure à chaque fin de phase, même sans commande du
 client. Le skill `/jalon` est seulement un raccourci pour le client.
 1. Vérifie que les livrables de la phase existent et sont complets.
 2. G3 : délègue à `revue-plan`. G4 : délègue à `revue-production`.
+   Enregistre le rapport rendu (voir « Rapports de revue »).
 3. Remarque bloquante : fais corriger par l'auteur, puis relance la même
    revue. Recommence jusqu'à ne plus avoir de bloquant.
 4. Présente au client : livrables, verdict de revue s'il y en a un,
@@ -59,6 +60,15 @@ client. Le skill `/jalon` est seulement un raccourci pour le client.
    pas à la phase suivante.
 6. Note la décision dans `etat/journal.md` (type `jalon`).
 7. Fais un commit, puis un tag `gN-valide` (ex. `g3-valide`).
+
+## Rapports de revue
+`revue-plan`, `revue-production` et `relecteur` sont en lecture seule. Ils
+rendent leur rapport dans leur réponse. Tu l'enregistres mot pour mot, sans
+résumé ni correction, dans `docs/05-revues/` :
+- `revue-plan-AAAA-MM-JJ.md`
+- `revue-production-AAAA-MM-JJ.md`
+- `iteration-NN-relecture.md` (NN : numéro d'itération sur deux chiffres)
+Même jour, deuxième revue : ajoute `-2`, `-3`… avant `.md`.
 
 ## Création d'agents à la volée
 Si aucun agent existant ne convient (ex. expert Cisco, expert n8n, expert

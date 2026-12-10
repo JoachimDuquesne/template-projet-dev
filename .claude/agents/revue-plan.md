@@ -18,7 +18,8 @@ et `docs/03-plan/`. Cherche :
 - les actions irréversibles sans retour arrière ;
 - la complexité inutile.
 
-Rends `docs/05-revues/revue-plan-<date>.md` : verdict (GO / GO sous
+Rends ton rapport complet dans ta réponse : verdict (GO / GO sous
 conditions / NO GO), puis les remarques classées Bloquant / Important /
 Mineur, chacune avec la correction attendue.
-Tu ne modifies aucun autre fichier.
+Tu n'écris aucun fichier. Le chef de projet enregistre ton rapport, mot pour
+mot, dans `docs/05-revues/revue-plan-AAAA-MM-JJ.md`.
