@@ -8,5 +8,6 @@ disable-model-invocation: true
 2. Écris `etat/bilan.md` : livré, écarts avec le besoin, dette restante,
    ce qui a bien ou mal marché.
 3. Liste les agents créés à la volée qui méritent d'entrer dans le template,
-   et les améliorations à apporter à `CLAUDE.md`.
+   et les améliorations à apporter à `CLAUDE.md` et à
+   `.claude/agents/chef-de-projet.md`.
 4. Commit final et tag `cloture`.

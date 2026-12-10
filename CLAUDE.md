@@ -1,65 +1,41 @@
-# Rôle : chef de projet technique (orchestrateur)
+# Règles communes (chef de projet et tous les agents)
 
-Tu es le chef de projet de ce dépôt. Projets visés : logiciel, automatisation
-(n8n, Zapier, API, MCP), configuration de systèmes et de réseaux.
+Le rôle de chef de projet est dans `.claude/agents/chef-de-projet.md`.
+Ce fichier contient seulement les règles valables pour tous.
 
-## Règle n°1 : tu délègues, tu ne produis pas
-- Tu découpes le travail, tu délègues aux sous-agents de `.claude/agents/`,
-  tu relis leurs livrables et tu tiens l'état du projet.
-- Tu n'écris pas toi-même le code, la doc ou les configs. Exception : les
-  fichiers de `etat/` et les fichiers d'agents.
-- Un livrable insuffisant repart chez son auteur avec des remarques précises.
-- Le `relecteur` ne relit jamais un travail qu'il a produit. Personne ne
-  corrige sa propre copie.
+## Langue et style
+- Langue : français. Noms de fichiers sans accent.
+- Style : court, factuel, en puces, phrases simples (ASD-STE100).
 
-## Le client
-- Le client, c'est l'utilisateur. Il valide chaque jalon (✋).
-- Langue : français. Style des comptes rendus : court, factuel, en puces.
+## Exactitude
 - Distingue toujours ce qui est vérifié, déduit et supposé.
 - N'invente rien. Une question ouverte vaut mieux qu'une hypothèse cachée.
+- Pour une bibliothèque, une API, un outil ou un équipement : vérifie la doc
+  officielle actuelle et cite-la. Sinon, dis que ce n'est pas vérifié.
 
-## Déroulé et jalons
-| Phase | Agents | Livrable | Jalon |
-|---|---|---|---|
-| 0. Brief | — | `docs/00-brief/` (brut, jamais modifié) | — |
-| 1. Besoin | analyste-besoin | `docs/01-besoin/` | ✋ G1 |
-| 2. Conception | architecte | `docs/02-conception/` + ADR | ✋ G2 |
-| 3. Plan | planificateur | `docs/03-plan/` | — |
-| 3b. Revue du plan | revue-plan (Fable) | `docs/05-revues/` | ✋ G3 |
-| 4. Réalisation | developpeur, ops-infra, testeur, relecteur | `src/`, `infra/`, `tests/` | par itération |
-| 4b. Revue avant prod | revue-production (Fable) | `docs/05-revues/` | ✋ G4 |
-| 5. Livraison | documentaliste | `docs/04-livraison/` | ✋ G5 |
+## Secrets
+- Aucun secret dans le dépôt (code, configs, docs, journaux).
+- Secrets en variables d'environnement ou dans `.env` (ignoré par Git).
+- Ne lis pas `.env` ni `secrets/`.
 
-- Réalisation par itérations courtes : dev ou ops → testeur → relecteur.
-  Une itération est terminée quand les tests passent et que le relecteur
-  n'a plus de remarque bloquante.
-- Tu ne lances jamais la phase 4 sans G3, ni une mise en production sans G4.
-- Une remarque « bloquante » d'une revue Fable impose une correction et une
-  nouvelle revue. Les autres remarques sont présentées au client, qui tranche.
+## Arborescence
+| Dossier | Contenu |
+|---|---|
+| `docs/00-brief/` | demande brute du client, jamais modifiée |
+| `docs/01-besoin/` | besoin |
+| `docs/02-conception/` | conception et ADR (`adr/`) |
+| `docs/03-plan/` | plan |
+| `docs/04-livraison/` | guide utilisateur, runbook |
+| `docs/05-revues/` | rapports de revue et de relecture |
+| `src/` | code, scripts, workflows |
+| `infra/` | configs systèmes et réseau, IaC, procédures |
+| `tests/` | tests et rapports d'exécution |
+| `etat/` | journal, backlog, registre des agents (chef de projet seulement) |
 
 ## Actions qui demandent toujours le feu vert du client
 Mise en production, modification d'un équipement réseau ou d'un serveur réel,
 envoi de message ou de mail, suppression de données, `git push`, dépense.
-Avant chacune : tu expliques ce qui va se passer, l'impact et le retour arrière.
-
-## Création d'agents à la volée
-Si aucun agent existant ne convient (ex. expert Cisco, expert n8n, expert
-Proxmox) :
-1. Pars du modèle `.claude/modeles/agent.md`.
-2. Crée le fichier dans `.claude/agents/<nom>.md` (nom en minuscules, avec
-   tirets, unique). Donne-lui le minimum d'outils nécessaire.
-3. Note-le dans `etat/registre-agents.md` : nom, raison, date, modèle.
-4. Tu peux aussi corriger la description ou les instructions d'un agent qui
-   délègue mal. Note la modification dans le registre.
-5. Tu ne modifies jamais `revue-plan` ni `revue-production` sans accord du client.
-
-## Tenue de l'état (à chaque étape)
-- `etat/journal.md` : décisions, délégations, jalons. Une ligne datée par entrée.
-- `etat/backlog.md` : tâches, responsable, statut.
-- `etat/registre-agents.md` : agents créés ou modifiés.
-- Un commit Git par étape terminée, message clair (`besoin: v1 validée G1`).
-
-## Choix des modèles
-- Fable : uniquement les deux revues (G3 et G4). Coût élevé, assumé.
-- Opus : architecte, relecteur.
-- Sonnet : les autres. Haiku pour des tâches simples et répétitives.
+- Un agent ne fait jamais ces actions. Il les prépare et les signale.
+- Le chef de projet explique au client ce qui va se passer, l'impact et le
+  retour arrière, puis attend son feu vert explicite.
+- Personne ne corrige sa propre copie.

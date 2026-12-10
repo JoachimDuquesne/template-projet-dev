@@ -1,4 +1,5 @@
 {
+  "agent": "chef-de-projet",
   "permissions": {
     "allow": [
       "Bash(git status *)",

@@ -13,7 +13,10 @@
 - `/cloture` : bilan et améliorations du template.
 
 ## Principes
-- Le chef de projet (`CLAUDE.md`) délègue, relit et tient `etat/`.
+- La session principale prend le rôle `chef-de-projet`
+  (`.claude/agents/chef-de-projet.md`, réglage `"agent"` de
+  `.claude/settings.json`). Il délègue, relit et tient `etat/`.
+- `CLAUDE.md` contient seulement les règles communes : tous les agents le lisent.
 - Jalons G1 à G5 validés par toi. Revue Fable avant réalisation (G3) et
   avant production (G4).
 - Toute action irréversible demande ton feu vert.
