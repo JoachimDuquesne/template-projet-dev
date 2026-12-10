@@ -1,5 +1,18 @@
 {
   "agent": "chef-de-projet",
+  "sandbox": {
+    "enabled": true,
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "*.github.com",
+        "*.githubusercontent.com",
+        "registry.npmjs.org",
+        "pypi.org",
+        "files.pythonhosted.org"
+      ]
+    }
+  },
   "permissions": {
     "allow": [
       "Bash(git status *)",
@@ -11,14 +24,26 @@
     ],
     "ask": [
       "Bash(git push *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)",
       "Bash(ssh *)",
       "Bash(scp *)",
       "Bash(rsync *)",
+      "Bash(sudo *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(nc *)",
+      "Bash(nmap *)",
       "Bash(terraform apply *)",
       "Bash(ansible-playbook *)",
       "Bash(kubectl apply *)",
+      "Bash(docker run *)",
       "Bash(docker push *)",
-      "Bash(rm *)"
+      "Bash(qm *)",
+      "Bash(pct *)",
+      "Bash(rm *)",
+      "mcp__n8n__*",
+      "mcp__zapier__*"
     ],
     "deny": [
       "Read(./.env)",

@@ -40,14 +40,53 @@
 1. Récupère l'URL du serveur MCP dans n8n ou dans Zapier (non fournie ici :
    elle dépend de ton instance ou de ton compte).
 2. Ajoute une entrée dans `.mcp.json`, nommée `n8n` ou `zapier` :
-   `"n8n": {"type": "http", "url": "<URL>", "headers": {"Authorization": "Bearer ${N8N_MCP_TOKEN}"}}`.
-   Le jeton reste dans une variable d'environnement, jamais dans le dépôt.
+   `"n8n": {"type": "http", "url": "<URL>"}`.
+   Authentification : suis la doc du service. Un jeton va dans `headers`
+   sous la forme `${NOM_VARIABLE}`, jamais en clair dans le dépôt.
 3. Donne ce serveur seulement à l'agent qui en a besoin (ex. un agent
    `expert-n8n`) : `mcp__n8n__*` dans `tools`, `n8n` dans `mcpServers`.
+4. Garde les noms `n8n` et `zapier` : les règles `ask` de
+   `.claude/settings.json` (`mcp__n8n__*`, `mcp__zapier__*`) utilisent ces
+   noms. Tous les outils de ces serveurs demandent ta confirmation.
+   Pour ne confirmer que les écritures (publication, exécution, écriture
+   Zapier) : lis les noms exacts des outils avec `/mcp`, puis remplace la
+   règle globale par une règle par outil (`mcp__n8n__<outil>`).
+
+## Sécurité : ce qui protège vraiment
+Vraie barrière (appliquée par le système) :
+- Bac à sable (`sandbox.enabled`) : les commandes Bash, celles des
+  sous-agents aussi, écrivent seulement dans le dossier du projet (et le
+  dossier temporaire). Réseau limité aux domaines de `allowedDomains`
+  (GitHub, npm, PyPI).
+- Règles `deny`, `ask`, `allow` sur les outils intégrés (Read, Edit, Write)
+  et MCP : appliquées par Claude Code, pas par le modèle.
+
+Pas une vraie barrière :
+- Les règles `Bash(...)` filtrent le texte de la commande, pas le
+  programme. Exemple : `git -C . push` échappe à `Bash(git push *)`.
+- Les règles Read/Edit ne bloquent pas un script (Python, Node…) qui ouvre
+  un fichier lui-même. Le bac à sable limite les écritures, pas la lecture
+  des fichiers du projet.
+- Sans bac à sable disponible (Linux sans bubblewrap, par exemple), les
+  commandes tournent hors bac à sable. Vérifie avec `/sandbox`.
+- Une commande bloquée par le bac à sable peut être relancée hors du bac à
+  sable. Claude Code te le demande d'abord (titre « unsandboxed »).
+  Refuse si tu ne sais pas pourquoi. Exception : une commande déjà en
+  `allow` (ex. `git commit`) est relancée sans question.
+- Les consignes des agents (« tu n'appliques rien ») : le modèle peut s'en
+  écarter.
+
+Effets du bac à sable à connaître :
+- `git commit` et `git tag` fonctionnent (dossier du projet).
+- `git push` en HTTPS vers GitHub passe ; en SSH, il échoue dans le bac à
+  sable. Le push reste soumis à ton feu vert.
+- `ssh`, `scp`, `rsync`, `docker` ne fonctionnent pas dans le bac à sable :
+  ils passent par une relance hors bac à sable, donc par ta confirmation.
+- Option plus stricte : `"allowUnsandboxedCommands": false` dans
+  `sandbox`. Plus aucune relance hors bac à sable : tu lances toi-même ces
+  commandes.
 
 ## À savoir
 - Le dossier `.claude/agents/` doit exister au lancement de la session :
   les nouveaux agents sont alors chargés en quelques secondes.
-- Les règles de `.claude/settings.json` filtrent les commandes usuelles,
-  mais ne sont pas une barrière de sécurité absolue.
 - Les revues Fable peuvent consommer des crédits supplémentaires.
