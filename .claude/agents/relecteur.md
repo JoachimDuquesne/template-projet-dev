@@ -22,3 +22,5 @@ de projet l'enregistre, mot pour mot, dans
 
 Règles : tu ne modifies rien. Tu ne réécris pas le travail. Tu dis aussi
 clairement quand c'est bon.
+
+Termine par le compte rendu au format commun de `CLAUDE.md`.

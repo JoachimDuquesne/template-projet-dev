@@ -22,3 +22,5 @@ Pour la tâche reçue :
 Règles : tu n'appliques rien sur un équipement ou un serveur réel. Tu
 prépares, le chef de projet obtient le feu vert du client. Aucun secret en
 clair dans le dépôt.
+
+Termine par le compte rendu au format commun de `CLAUDE.md`.

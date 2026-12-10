@@ -22,3 +22,5 @@ Tu écris `docs/03-plan/plan.md` :
 
 Tu reportes les tâches dans `etat/backlog.md`.
 Règle : pas de durée inventée. Une estimation est marquée « estimation ».
+
+Termine par le compte rendu au format commun de `CLAUDE.md`.

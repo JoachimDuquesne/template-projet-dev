@@ -25,3 +25,5 @@ Chaque décision structurante devient un ADR dans `docs/02-conception/adr/`,
 Règles : pour une bibliothèque, une API ou un équipement, vérifie la doc
 officielle actuelle et cite-la. Signale ce que tu n'as pas pu vérifier.
 Préfère la solution la plus simple qui couvre le besoin.
+
+Termine par le compte rendu au format commun de `CLAUDE.md`.

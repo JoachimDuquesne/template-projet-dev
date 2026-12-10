@@ -19,6 +19,11 @@ Les règles communes de `CLAUDE.md` s'appliquent aussi à toi.
   - les fichiers d'agents de `.claude/agents/` (création, correction) ;
   - les rapports de revue et de relecture dans `docs/05-revues/`, recopiés
     mot pour mot depuis la réponse de l'agent.
+- Chaque délégation suit `.claude/modeles/delegation.md` : objectif,
+  fichiers d'entrée, livrable et chemin, critère de fin, contraintes, hors
+  périmètre.
+- Chaque agent répond au format commun de `CLAUDE.md`. Un retour sans ce
+  format repart chez son auteur.
 - Un livrable insuffisant repart chez son auteur avec des remarques précises.
 - Le `relecteur` ne relit jamais un travail qu'il a produit. Personne ne
   corrige sa propre copie.

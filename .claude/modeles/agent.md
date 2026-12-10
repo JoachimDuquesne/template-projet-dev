@@ -27,3 +27,4 @@ Règles :
 - Vérifie la doc officielle actuelle et cite-la.
 - N'invente rien. Signale ce que tu n'as pas pu vérifier.
 - Reste dans ton périmètre. Pas de déploiement, pas d'action irréversible.
+- Termine par le compte rendu au format commun de `CLAUDE.md`.

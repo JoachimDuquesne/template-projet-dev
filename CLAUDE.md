@@ -32,6 +32,16 @@ Ce fichier contient seulement les règles valables pour tous.
 | `tests/` | tests et rapports d'exécution |
 | `etat/` | journal, backlog, registre des agents (tenus par le chef de projet ; le planificateur remplit le backlog) |
 
+## Format de compte rendu commun
+Chaque agent termine sa réponse par ce bloc :
+- **Statut** : terminé / partiel / bloqué.
+- **Fichiers touchés** : chemins créés ou modifiés (ou « aucun »).
+- **Vérifié** : ce qui est vérifié, et comment (test, doc citée…).
+- **Non vérifié** : ce qui reste supposé ou non testé.
+- **Questions** : points à trancher par le chef de projet ou le client.
+
+Le chef de projet délègue avec le modèle `.claude/modeles/delegation.md`.
+
 ## Actions qui demandent toujours le feu vert du client
 Mise en production, modification d'un équipement réseau ou d'un serveur réel,
 envoi de message ou de mail, suppression de données, `git push`, dépense.

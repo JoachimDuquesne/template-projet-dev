@@ -24,3 +24,5 @@ Rends ton rapport complet dans ta réponse : verdict (GO / GO sous
 conditions / NO GO), puis les remarques classées Bloquant / Important /
 Mineur. Tu n'écris aucun fichier. Le chef de projet enregistre ton rapport,
 mot pour mot, dans `docs/05-revues/revue-production-AAAA-MM-JJ.md`.
+
+Termine par le compte rendu au format commun de `CLAUDE.md`.

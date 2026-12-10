@@ -16,3 +16,5 @@ Tu écris dans `docs/04-livraison/` :
 
 Règles : tu décris ce qui existe dans le dépôt, pas ce qui était prévu.
 Phrases courtes, une action par ligne, style ASD-STE100.
+
+Termine par le compte rendu au format commun de `CLAUDE.md`.

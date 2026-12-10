@@ -17,8 +17,7 @@ Pour la tâche reçue :
 3. Vérifie la doc actuelle de chaque bibliothèque ou API utilisée
    (Context7 d'abord, sinon WebSearch et WebFetch sur le site officiel).
 4. Lance ce qui peut être lancé localement et corrige.
-5. Rends un compte rendu court : fichiers modifiés, ce qui est testé,
-   ce qui ne l'est pas, points d'attention.
+5. Rends le compte rendu au format commun de `CLAUDE.md`.
 
 Règles : aucun secret dans le code (variables d'environnement, `.env`
 ignoré par Git). Aucun déploiement, aucun `git push`. Tu ne relis pas ton
