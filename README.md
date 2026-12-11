@@ -6,6 +6,8 @@
 3. Lance `claude` à la racine du projet (connexion avec ton compte claude.ai).
 4. Tape `/demarrage`.
 
+Pour un premier essai du template : voir `exemples/README.md`.
+
 ## Commandes
 - `/demarrage` : lance l'analyse du besoin.
 - `/statut` : état du projet en dix lignes.
