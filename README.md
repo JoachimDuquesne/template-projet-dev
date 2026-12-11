@@ -29,6 +29,17 @@ Pour un premier essai du template : voir `exemples/README.md`.
 - Agents créés à la volée : tracés dans `etat/registre-agents.md`.
   `/cloture` propose ceux qui méritent d'entrer dans le template.
 
+## Vérification du template
+- `scripts/verifier-template.sh` contrôle la cohérence : YAML des agents et
+  skills, noms uniques, `tools` toujours explicite (jamais `Agent` hors chef
+  de projet), `maxTurns`, renvoi au format de compte rendu, agent en lecture
+  seule sans consigne d'écrire, serveurs MCP présents dans `.mcp.json`,
+  `settings.json` valide.
+- Prérequis : `python3` et PyYAML (`pip install pyyaml`).
+- Lancé automatiquement par GitHub Actions à chaque push et pull request
+  (`.github/workflows/verif.yml`).
+- À lancer aussi après la création d'un agent à la volée.
+
 ## Serveurs MCP
 - `.mcp.json` (racine) déclare les serveurs MCP du projet. Livré avec
   Context7 seulement (doc des bibliothèques), sans clé.
