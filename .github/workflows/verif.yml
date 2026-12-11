@@ -1,0 +1,20 @@
+name: Vérification du template
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Installer PyYAML
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet pyyaml
+      - name: Vérifier le template
+        run: PATH="$PWD/.venv/bin:$PATH" scripts/verifier-template.sh
